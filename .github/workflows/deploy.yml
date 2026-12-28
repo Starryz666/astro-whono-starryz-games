@@ -34,7 +34,7 @@ jobs:
       # SITE_URL 只写协议 + 域名，不要带结尾斜杠或子路径。
       - name: Build
         env:
-          SITE_URL: https://www.starryz.top
+          SITE_URL: https://games.starryz.top
           ASTRO_WHONO_BASE_PATH: /
         run: npm run build
 
