@@ -1,11 +1,11 @@
 {
-  "title": "星河旅馆",
-  "description": "Coding and Thinking.Love and Peace.",
+  "title": "玉米の游戏厅",
+  "description": "一起来玩游戏吧 ~",
   "defaultLocale": "zh-CN",
   "footer": {
     "startYear": 2026,
     "showCurrentYear": true,
-    "copyright": "Whono · Starry · Love and Peace"
+    "copyright": "Whono · Starry · Games"
   },
   "adminOverview": {
     "publicVisible": true,
@@ -13,8 +13,8 @@
   },
   "favicon": {
     "svg": null,
-    "png": "/images/site/favicon-256x256-3a9d1e9d.png",
-    "appleTouchIcon": "/images/site/apple-touch-icon-256x256-3a9d1e9d.png"
+    "png": "/images/site/favicon-256x256-a073e983.png",
+    "appleTouchIcon": "/images/site/apple-touch-icon-256x256-b7667cfc.png"
   },
   "socialLinks": {
     "github": "https://github.com/Starryz666",

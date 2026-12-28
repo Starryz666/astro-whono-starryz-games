@@ -356,8 +356,8 @@ describe('theme-settings revision semantics', () => {
 
     expect(resolved.settings.site.favicon).toEqual({
       svg: null,
-      png: '/images/site/favicon-256x256-3a9d1e9d.png',
-      appleTouchIcon: '/images/site/apple-touch-icon-256x256-3a9d1e9d.png'
+      png: '/images/site/favicon-256x256-a073e983.png',
+      appleTouchIcon: '/images/site/apple-touch-icon-256x256-b7667cfc.png'
     });
     // site.json 显式配置了 PNG 与 Apple 触摸图标，来源应标记为 new。
     expect(resolved.sources.site.faviconPng).toBe('new');
@@ -366,12 +366,12 @@ describe('theme-settings revision semantics', () => {
         rel: 'icon',
         type: 'image/png',
         sizes: '256x256',
-        href: '/images/site/favicon-256x256-3a9d1e9d.png'
+        href: '/images/site/favicon-256x256-a073e983.png'
       },
       {
         rel: 'apple-touch-icon',
         sizes: '256x256',
-        href: '/images/site/apple-touch-icon-256x256-3a9d1e9d.png'
+        href: '/images/site/apple-touch-icon-256x256-b7667cfc.png'
       }
     ]);
   });

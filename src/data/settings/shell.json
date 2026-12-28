@@ -1,5 +1,5 @@
 {
-  "brandTitle": "星河旅馆",
+  "brandTitle": "玉米の游戏厅",
   "quote": "Who am I?\nWhere do I come from?\nWhere am I going?",
   "nav": [
     {
@@ -21,7 +21,7 @@
       "label": "小记",
       "ornament": "·",
       "order": 3,
-      "visible": true
+      "visible": false
     },
     {
       "id": "archive",
