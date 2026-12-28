@@ -15,12 +15,12 @@
 
 ## 朋友们 & Links
 
-:::friend{name="Xuu Space by Patrick" url="https://www.patrickxuu.top/" avatar="https://www.patrickxuu.top/author/avatar.png"}
-Notes on code, ideas, and life.
-:::
-
 :::friend{name="星河旅馆" url="https://www.starryz.top/" avatar="https://www.starryz.top/author/avatar.webp"}
 我的主站，欢迎来玩 ~
+:::
+
+:::friend{name="Xuu Space by Patrick" url="https://www.patrickxuu.top/" avatar="https://www.patrickxuu.top/author/avatar.png"}
+Notes on code, ideas, and life.
 :::
 
 :::friend{name="YoSheep's 学习笔记" url="https://yosheep.com/" avatar="https://yosheep.com/img/yeah_circle.jpg"}
