@@ -21,7 +21,7 @@
       "label": "小记",
       "ornament": "·",
       "order": 3,
-      "visible": false
+      "visible": true
     },
     {
       "id": "archive",
