@@ -5,9 +5,10 @@
   tags: [ CS2, 游戏设置 ],
   draft: false,
   archive: true,
-  slug: essay-261228-2j6d
+  slug: essay-261228-95rc
 }
 ---
+
 
 ## autoexec.cfg
 
